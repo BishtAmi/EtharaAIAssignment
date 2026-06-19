@@ -1,0 +1,63 @@
+# ============================================================
+# Environment files (never commit real secrets)
+# ============================================================
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# ============================================================
+# Python / Backend
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Alembic local artifacts (keep versions/ and env.py, ignore generated cache only)
+backend/alembic/__pycache__/
+
+# ============================================================
+# Node / Frontend
+# ============================================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+
+# ============================================================
+# Docker
+# ============================================================
+*.pid
+
+# ============================================================
+# Database
+# ============================================================
+*.sqlite3
+pgdata/
+
+# ============================================================
+# OS / Editor
+# ============================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
